@@ -1,42 +1,61 @@
-# Weather_Monitoring_System
 # 🌤️ Weather Tracker
 
-A full-stack Weather Tracker application built using **React (Vite)** for the frontend and **FastAPI** for the backend. The application provides real-time weather information, a multi-day forecast, weather alerts, and stores recent search history.
+A full-stack Weather Tracker application built using **React (Vite)** and **FastAPI**. The application allows users to search for weather information by city, view current weather conditions, check forecasts, and manage search history through RESTful APIs.
+
+---
 
 ## 🚀 Features
 
 - 🔍 Search weather by city
-- 🌡️ View current temperature and weather conditions
+- 🌡️ Current weather information
 - 📅 Multi-day weather forecast
-- ⚠️ Weather alerts (when available)
-- 🕒 Recent search history
-- 📍 Geocoding support for city lookup
-- 🎨 Modern and responsive user interface
+- 📍 Geocode city names into coordinates
+- 🕒 View recent search history
+- 🗑️ Delete individual history records
+- 🧹 Clear all search history
+- 📱 Responsive and user-friendly interface
+
+---
 
 ## 🛠️ Tech Stack
 
 ### Frontend
 - React (Vite)
 - Axios
+- HTML
 - CSS
+- JavaScript
 
 ### Backend
 - FastAPI
 - Python
 - SQLite
-- Open-Meteo Weather API
+- Open-Meteo API
 - Geocoding API
+
+---
 
 ## 📂 Project Structure
 
 ```
 Weather-Tracker/
-│── backend/
-│── frontend/
-│── README.md
+│
+├── backend/
+├── frontend/
+├── README.md
+└── requirements.txt
 ```
 
-## ▶️ Getting Started
+---
+
+## ⚙️ Installation
+
+### Clone the repository
+
+```bash
+git clone https://github.com/<your-username>/weather-tracker.git
+cd weather-tracker
+```
 
 ### Backend
 
@@ -46,7 +65,7 @@ pip install -r requirements.txt
 uvicorn main:app --reload
 ```
 
-Backend runs on:
+Backend:
 
 ```
 http://127.0.0.1:8000
@@ -60,31 +79,38 @@ npm install
 npm run dev
 ```
 
-Frontend runs on:
+Frontend:
 
 ```
 http://localhost:5173
 ```
 
-## 📌 API Endpoints
+---
+
+## 📌 REST API Endpoints
 
 | Method | Endpoint | Description |
 |---------|----------|-------------|
-| GET | `/weather/forecast/{city}` | Retrieve current weather and forecast |
-| GET | `/history` | Retrieve recent search history |
+| GET | `/weather/geocode/{city}` | Retrieve latitude and longitude of a city |
+| GET | `/weather/current/{city}` | Fetch current weather details |
+| GET | `/weather/forecast/{city}` | Fetch weather forecast |
+| GET | `/history/` | Retrieve search history |
+| DELETE | `/history/` | Clear all search history |
+| DELETE | `/history/{history_id}` | Delete a specific history record |
 
-## 📷 Screenshots
+---
 
-> Add screenshots of the application here.
+## 🎯 Future Enhancements
 
-## 📖 Future Enhancements
-
-- Dark/Light mode
+- User Authentication
+- Favorite Cities
 - Air Quality Index (AQI)
-- Interactive weather charts
-- User authentication
-- Favorite locations
-- Docker deployment
+- Weather Maps
+- Hourly Forecast
+- Dark/Light Theme
+- Docker Deployment
+
+---
 
 ## 👩‍💻 Author
 
