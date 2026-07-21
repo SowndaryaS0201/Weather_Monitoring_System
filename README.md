@@ -99,6 +99,14 @@ http://localhost:5173
 | DELETE | `/history/{history_id}` | Delete a specific history record |
 
 ---
+<img width="842" height="490" alt="image" src="https://github.com/user-attachments/assets/bed4ce4e-9d02-4a43-8be0-dcc94ac3319c" />
+<img width="842" height="490"  alt="image" src="https://github.com/user-attachments/assets/fee202ca-27e5-4683-8c1e-33179e602d73" />
+<img width="842" height="490"  alt="image" src="https://github.com/user-attachments/assets/1500c6e1-9c44-434c-9dee-0aa7fca438f2" />
+<img width="842" height="490"  alt="image" src="https://github.com/user-attachments/assets/8f617da6-bd3b-4973-bd1c-bf1ace33a5ce" />
+
+
+
+
 
 ## 🎯 Future Enhancements
 
