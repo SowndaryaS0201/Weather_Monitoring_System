@@ -1,0 +1,57 @@
+.history{
+
+margin-top:40px;
+
+background:rgba(255,255,255,.18);
+
+backdrop-filter:blur(12px);
+
+border-radius:20px;
+
+padding:25px;
+
+color:white;
+
+}
+
+.history h2{
+
+margin-bottom:20px;
+
+}
+
+.history table{
+
+width:100%;
+
+border-collapse:collapse;
+
+}
+
+.history th{
+
+background:rgba(255,255,255,.2);
+
+padding:15px;
+
+}
+
+.history td{
+
+padding:15px;
+
+text-align:center;
+
+}
+
+.history tr:nth-child(even){
+
+background:rgba(255,255,255,.08);
+
+}
+
+.history tr:hover{
+
+background:rgba(255,255,255,.18);
+
+}
